@@ -132,7 +132,7 @@ export default function Process() {
                     WhatsApp: +62 858-8197-4020
                   </a>
                 </li>
-                <li>Email: hello@Nongslab.com</li>
+                <li>Email: nlabs.asia@gmail.com</li>
               </ul>
             </div>
           </div>
